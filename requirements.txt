@@ -1,0 +1,10 @@
+# requirements.txt — POJK AI-Auditor
+# Install dengan: py -m pip install -r requirements.txt
+
+pdfplumber
+sentence-transformers
+streamlit
+fpdf2
+pandas
+scikit-learn
+torch
